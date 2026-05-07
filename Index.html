@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Proyectos - Damian M.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-bg: #0f172a;
+            --accent-color: #38bdf8;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --text-color: #f1f5f9;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--primary-bg);
+            color: var(--text-color);
+            background-image: radial-gradient(circle at top right, #1e293b, #0f172a);
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-weight: 300;
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-color);
+            box-shadow: 0 10px 30px rgba(56, 189, 248, 0.2);
+        }
+
+        .card-preview {
+            height: 180px;
+            background: linear-gradient(45deg, #1e293b, #334155);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .card-preview i {
+            font-size: 3rem;
+            opacity: 0.5;
+        }
+
+        .card-body {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-body h2 {
+            margin-top: 0;
+            font-size: 1.5rem;
+            color: var(--accent-color);
+        }
+
+        .card-body p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent-color);
+            color: #000;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 10px;
+            font-weight: bold;
+            text-align: center;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #7dd3fc;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            opacity: 0.6;
+            font-size: 0.9rem;
+        }
+
+        .tag {
+            font-size: 0.75rem;
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent-color);
+            padding: 4px 10px;
+            border-radius: 5px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DAMIAN M.</h1>
+        <p>Desarrollo de Aplicaciones y Videojuegos | Paso del Rey, Argentina</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            
+            <!-- App-MatePlay -->
+            <article class="card">
+                <div class="card-preview">
+                    <!-- El usuario puede reemplazar esto con una imagen -->
+                    <span style="font-size: 50px;">+−</span>
+                </div>
+                <div class="card-body">
+                    <h2>App-MatePlay</h2>
+                    <p>Herramienta interactiva diseñada para la enseñanza y práctica de las matemáticas en el ámbito educativo.</p>
+                    <div style="margin-bottom: 15px;">
+                        <span class="tag">Educación</span>
+                        <span class="tag">Matemáticas</span>
+                    </div>
+                    <a href="https://mayorudamian-hue.github.io/App-MatePlay/" class="btn">Abrir Aplicación</a>
+                </div>
+            </article>
+
+            <!-- Detectives -->
+            <article class="card">
+                <div class="card-preview">
+                    <span style="font-size: 50px;">🔍</span>
+                </div>
+                <div class="card-body">
+                    <h2>Detectives</h2>
+                    <p>Un desafío de lógica y misterio donde se deben resolver enigmas mediante la observación y el análisis.</p>
+                    <div style="margin-bottom: 15px;">
+                        <span class="tag">Lógica</span>
+                        <span class="tag">Misterio</span>
+                    </div>
+                    <a href="https://mayorudamian-hue.github.io/Detectives/" class="btn">Jugar Ahora</a>
+                </div>
+            </article>
+
+            <!-- Laboratorio Científico -->
+            <article class="card">
+                <div class="card-preview">
+                    <span style="font-size: 50px;">🧪</span>
+                </div>
+                <div class="card-body">
+                    <h2>Laboratorio Científico</h2>
+                    <p>Simulador interactivo orientado a la experimentación científica y el aprendizaje de conceptos de laboratorio.</p>
+                    <div style="margin-bottom: 15px;">
+                        <span class="tag">Ciencia</span>
+                        <span class="tag">Simulación</span>
+                    </div>
+                    <a href="https://mayorudamian-hue.github.io/laboratorio-cientifico/" class="btn">Entrar al Laboratorio</a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Damian M. - Pilar / Moreno / Paso del Rey</p>
+    </footer>
+
+</body>
+</html>
